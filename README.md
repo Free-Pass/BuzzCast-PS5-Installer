@@ -10,7 +10,7 @@
 
 ![Installer preview showing Ready to play, BuzzCast v2 and an eight-player limit](preview.png)
 
-*These previews are translated into English. Beta 1 runs in Portuguese. “Tudo pronto” means “Ready to play” and confirms that BuzzCast v2 is installed with automatic mode enabled. Test the connection by joining a game from a phone.*
+*Beta 1 uses English throughout the installer. “Ready to play” confirms that BuzzCast v2 is installed with automatic mode enabled. Test the connection by joining a game from a phone.*
 
 This community project brings [bacoinz’s BuzzCast](https://github.com/bacoinz/BuzzCast) phone controls to [PS5SX3](https://github.com/Swordpdf/PS5SX3). The console hosts the controller page during a compatible game. Each player scans a QR code and picks a seat in their browser. No computer or phone app is needed during play.
 
@@ -20,8 +20,8 @@ This community project brings [bacoinz’s BuzzCast](https://github.com/bacoinz/
 ## Install on PS5
 
 1. Start with a working PS5SX3 1.0 installation in `/data/homebrew/PPSA99303/`. Close the emulator. Your homebrew launcher must allow the installer to access that folder.
-2. Get **BuzzCast-PS5-Installer-1.0.zip** from [Releases](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases). Extract it and transfer **PPSA99468** into `/data/homebrew/` with PS5Upload or FTP. Keep both folders side by side. Stop if another app already uses that ID.
-3. Open **BuzzCast PS5 Installer**. The first scan is read-only. If it says **Tudo pronto**, close the installer. You are ready to start the game.
+2. Get **BuzzCast-PS5-Installer-1.0-EN.zip** from [Releases](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases). Extract it and transfer **PPSA99468** into `/data/homebrew/` with PS5Upload or FTP. Keep both folders side by side. Stop if another app already uses that ID.
+3. Open **BuzzCast PS5 Installer**. The first scan is read-only. If it says **Ready to play**, close the installer. You are ready to start the game.
 4. On the original version or v1, press **✕**, release it and press **✕** again to install v2. **○** cancels. Allow 250 MB of additional free space and keep the installer open until it finishes.
 
 | 1 · Original emulator detected | 2 · Confirm the change |
@@ -40,10 +40,10 @@ The local HTTP service has no password or encryption. Anyone on the network may 
 
 | On screen | What to do |
 | --- | --- |
-| **BuzzCast desligado** | Enable Automatic in PS5SX3 and restart the game. |
-| **Sem acesso** | The installer could not read the installation. Check launcher access. |
-| **Definições por verificar** | Check settings in PS5SX3. Custom data paths may prevent detection. |
-| **Versão desconhecida** | Leave the executable in place. Wait for a compatible release. |
+| **BuzzCast is off** | Enable Automatic in PS5SX3 and restart the game. |
+| **Access denied** | The installer could not read the installation. Check launcher access. |
+| **Check your settings** | Check settings in PS5SX3. Custom data paths may prevent detection. |
+| **Unknown version** | Leave the executable in place. Wait for a compatible release. |
 
 **□** scans again. An official emulator update can replace the modified executable. The installer checks files offline and never downloads updates.
 
@@ -51,9 +51,9 @@ The installer backs up the current executable in `/data/buzzcast-installer/` bef
 
 ## Guia em português
 
-1. Fecha o PS5SX3 1.0 normal e guarda uma cópia da instalação. Descarrega o ZIP do instalador em [Releases](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases).
+1. Fecha o PS5SX3 1.0 normal e guarda uma cópia da instalação. Descarrega o ZIP do instalador em inglês (`-EN.zip`) em [Releases](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases).
 2. Extrai e envia apenas a pasta **PPSA99468** para `/data/homebrew/` pelo PS5Upload. Mantém a pasta **PPSA99303** separada. Se o identificador já estiver ocupado, cancela.
-3. Abre o instalador. Se aparecer **Tudo pronto**, fecha-o e inicia o jogo. Para instalar na versão original ou atualizar a v1, prime **✕**, solta e confirma com **✕**. Reserva 250 MB adicionais. **○** cancela e **□** volta a verificar.
+3. Abre o instalador. Se aparecer **Ready to play**, fecha-o e inicia o jogo. Para instalar na versão original ou atualizar a v1, prime **✕**, solta e confirma com **✕**. Reserva 250 MB adicionais. **○** cancela e **□** volta a verificar.
 4. Em **Settings → BuzzCast**, escolhe **Automatic** e o limite de 4 ou 8. Para seis pessoas escolhe **8**. Dentro do jogo, prime **L1 + R1 + painel tátil** e abre **Game → BuzzCast**.
 5. Cada pessoa lê o código QR e escolhe um lugar no telemóvel. Usa uma rede privada de confiança. O serviço HTTP não tem palavra-passe. Nunca exponhas a porta 8765 à Internet.
 
