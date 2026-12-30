@@ -5,22 +5,25 @@
 
 **Play Buzz! on PS5SX3 with up to eight phones as buzzers.**
 
-[Download the experimental installer](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases/tag/v1.0.0-beta.1) · [Installation](#install-on-ps5) · [Connect your phones](#connect-your-phones) · [Credits](#credits) · [Source](#source-and-licences)
+[Download Beta 2](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases/tag/v1.0.0-beta.2) · [Installation](#install-on-ps5) · [Connect your phones](#connect-your-phones) · [Credits](#credits) · [Source](#source-and-licences)
 </div>
 
 ![Installer preview showing Ready to play, BuzzCast v2 and an eight-player limit](preview.png)
 
-*Beta 1 uses English throughout the installer. “Ready to play” confirms that BuzzCast v2 is installed with automatic mode enabled. Test the connection by joining a game from a phone.*
+*The installer runs in English. “Ready to play” confirms that BuzzCast v2 is installed with automatic mode enabled. Test the connection by joining a game from a phone.*
 
 This community project brings [bacoinz’s BuzzCast](https://github.com/bacoinz/BuzzCast) phone controls to [PS5SX3](https://github.com/Swordpdf/PS5SX3). The console hosts the controller page during a compatible game. Each player scans a QR code and picks a seat in their browser. No computer or phone app is needed during play.
 
 > [!IMPORTANT]
-> **Experimental release.** The in-game integration has been used on a PS5. The separate installer passed local file tests and still needs on-console validation. Back up your existing installation first. Only the standard PS5SX3 1.0 build and this project's v1 and v2 builds are recognised. Fast builds and unknown versions are blocked.
+> **Beta 2 fixes a startup crash (CE-107750-0) reported with Beta 1.** The installer now opens on the PS5 that reported the issue. Installation and restore were tested locally with copies of the executables. Back up your existing installation first. Only the standard PS5SX3 1.0 build and this project's v1 and v2 builds are recognised. Fast builds and unknown versions are blocked.
 
 ## Install on PS5
 
+**Already have Beta 1?** Close the installer and merge the new `PPSA99468` folder into your existing installer folder. Replace matching files. Leave `PPSA99303` alone. If BuzzCast already works in your games, you do not need to reinstall the integration.
+
+
 1. Start with a working PS5SX3 1.0 installation in `/data/homebrew/PPSA99303/`. Close the emulator. Your homebrew launcher must allow the installer to access that folder.
-2. Get **BuzzCast-PS5-Installer-1.0-EN.zip** from [Releases](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases). Extract it and transfer **PPSA99468** into `/data/homebrew/` with PS5Upload or FTP. Keep both folders side by side. Stop if another app already uses that ID.
+2. Get **BuzzCast-PS5-Installer-1.0-EN.zip** from [Beta 2](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases/tag/v1.0.0-beta.2). Extract it and transfer **PPSA99468** into `/data/homebrew/` with PS5Upload or FTP. Keep both folders side by side. Stop if another app already uses that ID.
 3. Open **BuzzCast PS5 Installer**. The first scan is read-only. If it says **Ready to play**, close the installer. You are ready to start the game.
 4. On the original version or v1, press **✕**, release it and press **✕** again to install v2. **○** cancels. Allow 250 MB of additional free space and keep the installer open until it finishes.
 
@@ -59,7 +62,7 @@ The installer backs up the current executable in `/data/buzzcast-installer/` bef
 
 ## Source and licences
 
-- [Installer source, build tools, UI and tests](Installer-source.zip) · [GPL-3.0-or-later](LICENSE). See the included README and NOTICE for build instructions and third-party notices.
+- [Browse the installer source, build tools, UI and tests](BuzzCast-Installer/) · [Download source](Installer-source.zip) · [GPL-3.0-or-later](LICENSE). See the included README and NOTICE for build instructions and third-party notices.
 - [PS5SX3 integration patch](PS5SX3-BuzzCast-v2.patch) · [GPL-2.0-only](LICENSE-PS5SX3). The release includes the original PS5SX3 source snapshot. [Submodule revisions](Submodules.txt) are pinned by the upstream commit.
 - [BuzzCast phone interface](https://github.com/bacoinz/BuzzCast/tree/0de7564) · [MIT, © 2026 bacoinz](LICENSE-BuzzCast).
 
