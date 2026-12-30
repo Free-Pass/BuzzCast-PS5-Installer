@@ -8,9 +8,9 @@
 [Download the experimental installer](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases/tag/v1.0.0-beta.1) · [Guia em português](#guia-em-português) · [Credits](#credits) · [Source](#source-and-licences)
 </div>
 
-![Installer preview showing Tudo pronto, BuzzCast v2 and an eight-player limit](preview.png)
+![Installer preview showing Ready to play, BuzzCast v2 and an eight-player limit](preview.png)
 
-*Preview of the Portuguese interface. “Tudo pronto” means the installer recognised v2 and automatic mode. Test the connection by joining a game from a phone.*
+*These previews are translated into English. Beta 1 runs in Portuguese. “Tudo pronto” means “Ready to play” and confirms that BuzzCast v2 is installed with automatic mode enabled. Test the connection by joining a game from a phone.*
 
 This community project brings [bacoinz’s BuzzCast](https://github.com/bacoinz/BuzzCast) phone controls to [PS5SX3](https://github.com/Swordpdf/PS5SX3). The console hosts the controller page during a compatible game. Each player scans a QR code and picks a seat in their browser. No computer or phone app is needed during play.
 
