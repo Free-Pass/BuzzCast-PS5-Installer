@@ -5,7 +5,7 @@
 
 **Play Buzz! on PS5SX3 with up to eight phones as buzzers.**
 
-[Download the experimental installer](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases/tag/v1.0.0-beta.1) · [Guia em português](#guia-em-português) · [Credits](#credits) · [Source](#source-and-licences)
+[Download the experimental installer](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases/tag/v1.0.0-beta.1) · [Installation](#install-on-ps5) · [Connect your phones](#connect-your-phones) · [Credits](#credits) · [Source](#source-and-licences)
 </div>
 
 ![Installer preview showing Ready to play, BuzzCast v2 and an eight-player limit](preview.png)
@@ -48,16 +48,6 @@ The local HTTP service has no password or encryption. Anyone on the network may 
 **□** scans again. An official emulator update can replace the modified executable. The installer checks files offline and never downloads updates.
 
 The installer backs up the current executable in `/data/buzzcast-installer/` before replacing `PPSA99303/eboot.bin`. It leaves games, saves and settings in place. From v2, **△** then **✕** restores the bundled standard 1.0 executable. It does not roll back to v1.
-
-## Guia em português
-
-1. Fecha o PS5SX3 1.0 normal e guarda uma cópia da instalação. Descarrega o ZIP do instalador em inglês (`-EN.zip`) em [Releases](https://github.com/Free-Pass/BuzzCast-PS5-Installer/releases).
-2. Extrai e envia apenas a pasta **PPSA99468** para `/data/homebrew/` pelo PS5Upload. Mantém a pasta **PPSA99303** separada. Se o identificador já estiver ocupado, cancela.
-3. Abre o instalador. Se aparecer **Ready to play**, fecha-o e inicia o jogo. Para instalar na versão original ou atualizar a v1, prime **✕**, solta e confirma com **✕**. Reserva 250 MB adicionais. **○** cancela e **□** volta a verificar.
-4. Em **Settings → BuzzCast**, escolhe **Automatic** e o limite de 4 ou 8. Para seis pessoas escolhe **8**. Dentro do jogo, prime **L1 + R1 + painel tátil** e abre **Game → BuzzCast**.
-5. Cada pessoa lê o código QR e escolhe um lugar no telemóvel. Usa uma rede privada de confiança. O serviço HTTP não tem palavra-passe. Nunca exponhas a porta 8765 à Internet.
-
-A integração foi usada numa PS5. O instalador independente ainda precisa de validação na consola. **△** e depois **✕** repõem o executável original 1.0. Uma atualização oficial pode substituir o BuzzCast. Se a versão for desconhecida, aguarda uma edição compatível.
 
 ## Credits
 
